@@ -1,0 +1,83 @@
+#EXTM3U
+
+# ---------- AZƏRBAYCAN KANALLARI ----------
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="AzTV", AzTV
+https://edge1.azerbaijan.az/live/aztv/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="İTV", İTV
+https://edge1.azerbaijan.az/live/itv/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="CBC", CBC
+https://edge1.azerbaijan.az/live/cbc/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="Space TV", Space TV
+https://stream.spacetv.az/live/space/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="Xəzər TV", Xəzər TV
+https://khazar-live.edge.mediacdn.ru/live/khazar/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="Lider TV", Lider TV
+https://lider-live.edge.mediacdn.ru/live/lider/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="ANS TV", ANS TV
+https://ans-live.edge.mediacdn.ru/live/ans/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="ATV Azerbaijan", ATV
+https://atv-live.edge.mediacdn.ru/live/atv/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="ARB", ARB
+https://arb-live.edge.mediacdn.ru/live/arb/playlist.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="Mədəniyyət TV", Mədəniyyət TV
+https://medeniyyet-live.edge.mediacdn.ru/live/medeniyyet/playlist.m3u8
+
+# ---------- TÜRKİYƏ KANALLARI ----------
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT 1", TRT 1
+https://tv-trt1.live.trtcdn.com/trt1/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Haber", TRT Haber
+https://tv-trthaber.live.trtcdn.com/trthaber/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Spor", TRT Spor
+https://tv-trtspor1.live.trtcdn.com/trtspor/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Belgesel", TRT Belgesel
+https://tv-trtbelgesel.live.trtcdn.com/trtbelgesel/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Türk", TRT Türk
+https://tv-trtturk.live.trtcdn.com/trtturk/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="ATV", ATV
+https://atv-live.trcdn.com/atv/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Kanal D", Kanal D
+https://kanald-live.trcdn.com/kanald/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Show TV", Show TV
+https://showtv-live.trcdn.com/showtv/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Star TV", Star TV
+https://startv-live.trcdn.com/startv/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TV8", TV8
+https://tv8-live.trcdn.com/tv8/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Haber Global", Haber Global
+https://live-cdn.haberglobal.com.tr/haberglobal/live.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Halk TV", Halk TV
+https://tv.halktv.com.tr/halktv.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Kanal 7", Kanal 7
+https://yayin.kanal7.com/live/kanal7.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="24 TV", 24 TV
+https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TVNET", TVNET
+https://tvnet-live.daioncdn.net/tvnet/tvnet.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Ulusal Kanal", Ulusal Kanal
+https://stream.ulusal.com.tr/ulusal.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="NTV", NTV
+https://nt4p2o4p4o.live.umbrellaplayer.com/ntv/playlist.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="CNN Türk", CNN Türk
+https://live.duhnet.tv/S2/HLS_LIVE/cnn_turk/index.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Bloomberg HT", Bloomberg HT
+https://live.duhnet.tv/S2/HLS_LIVE/bloomberght/index.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="A Haber", A Haber
+https://trkvz-live.daioncdn.net/ahaber/ahaber.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="A2 TV", A2 TV
+https://trkvz-live.daioncdn.net/a2/a2.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TGRT Haber", TGRT Haber
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="Ülke TV", Ülke TV
+https://ulkekanal-live.daioncdn.net/ulketv/ulketv.m3u8
+
+# ---------- Əlavə İdman / Musiqi / Regional Kanallar ----------
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Müzik", TRT Müzik
+https://tv-trtmuzik.live.trtcdn.com/trtmuzik/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Çocuk", TRT Çocuk
+https://tv-trtcocuk.live.trtcdn.com/trtcocuk/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Belgesel", TRT Belgesel
+https://tv-trtbelgesel.live.trtcdn.com/trtbelgesel/master.m3u8
+#EXTINF:-1 tvg-language="Turkish" tvg-name="TRT Spor 2", TRT Spor 2
+https://tv-trtspor2.live.trtcdn.com/trtspor2/master.m3u8
+#EXTINF:-1 tvg-language="Azerbaijani" tvg-name="Mədəniyyət TV", Mədəniyyət TV
+https://medeniyyet-live.edge.mediacdn.ru/live/medeniyyet/playlist.m3u8
